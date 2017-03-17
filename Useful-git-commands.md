@@ -1,7 +1,7 @@
 Below are some of the git commands that I found useful. Because I don't have to use these commands often, I tend to forget them. Hence I'm collecting them here. 
 > Note: Feel free to edit or make suggestions or even add more commands
 
-### To change the url of the origin
+### To set the *origin* url
     git remote set-url origin <https://github.com/<user_name>/<project_name>.git>
 
 ### To add upstream
