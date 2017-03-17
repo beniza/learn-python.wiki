@@ -1,7 +1,9 @@
 This is a modified neutralized version of the work-flow described by [[@fgiasson]] (https://github.com/structureddynamics/OSF-Widgets/wiki/Collaboration:-git-development-workflow)
 # How to Contribute on a GitHub project
 
-Welcome to the GitHub Contributors Guide. This documentation aims to document how contributors and collaborators should work when using Git, GitHub and the development workflow. This workflow supports the parallel development on multiple major versions of a project on GitHub. However, in most cases older versions of a project will only get bug fixes and no new features. This Git workflow is **greatly** inspired by the development workflow of the [Doctrine Projects](http://www.doctrine-project.org/) (in fact, it is same one, with some modifications related to the Semantic Components project).
+Welcome to the GitHub Contributors Guide. This documentation aims to document how contributors and collaborators should work when using Git, GitHub and the development workflow. This workflow supports the parallel development on multiple major versions of a project on GitHub. However, in most cases older versions of a project will only get bug fixes and no new features. 
+
+> Note: This Git workflow is **greatly** inspired by the development workflow of the [Doctrine Projects](http://www.doctrine-project.org/) (in fact, it is same one, with some modifications related to the Semantic Components project). --fgiasson
 
 # Contributors vs Collaborators
 Before continuing you need to understand the difference between a contributor and a collaborator.
