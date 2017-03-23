@@ -13,9 +13,11 @@ In a collaboration task, communication between the collaborates keep them walk t
   1. Why are you making this change (purpose)?
   2. How does this differ from other implementations (Why)?
 
-> Other Tips to improve your commit messages: 
+### Other Tips to improve your commit messages:
+__[[adapted from Chris Beams' article]](https://chris.beams.io/posts/git-commit)__
   > * Write your message in imperative mood in the summary line
   > * Wrap the body text at 72 characters
+  > * Capitalize the subject line 
 
 ## Test your code before committing
 Obviously, you'd say. Still we are tempted to "think" that _my code works_ out of the box. While it is difficult for a coder to test the code thoroughly you must make sure that your it is completed and has no side effects. Keep the big picture in mind as you test your code. 
