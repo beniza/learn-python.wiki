@@ -8,8 +8,16 @@ A commit is a message to yourself and other collaborators that you have finished
 ## Commit often
 Having said that, you shouldn't wait for a large section to complete before making a commit. As I mentioned above, complete your task in small chunks and commit after each chunk is completed. This will help you keep your related changes together, moreover it allows you to share your code more often with your colleagues. This tip will come very handy if you ever have to work on a project with rapid changes as it will help you avoid merge conflicts.
 
+## Write good commit messages
+In a collaboration task, communication between the collaborates keep them walk towards achieving the shared objectives. Your commit messages are one of the important way of communicating with other collaborations. Always use the first line (less than 50 words) to Summarize the purpose behind the change. Then leave a blank line and add more specific and detailed messages. It is also import to write good commit messages. We all know that **done** or **completed** or **edited main.py** etc. are not good commit messages. You can write good commit messages if you try to answer the following questions in your commit messages:
+  1. Why are you making this change (purpose)?
+  2. How does this differ from other implementations (Why)?
+
+> Other Tips to improve your commit messages: 
+  > * Write your message in imperative mood in the summary line
+  > * Wrap the body text at 72 characters
+
 ## Test your code before committing
 Obviously, you'd say. Still we are tempted to "think" that _my code works_ out of the box. While it is difficult for a coder to test the code thoroughly you must make sure that your it is completed and has no side effects. Keep the big picture in mind as you test your code. 
 > Note: Always take step back before committing and think what impact your code make on the program as a whole and what other collaborators are doing.
 
-## 
