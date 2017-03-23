@@ -13,8 +13,7 @@ In a collaboration task, communication between the collaborates keep them walk t
   1. Why are you making this change (purpose)?
   2. How does this differ from other implementations (Why)?
 
-### Other Tips to improve your commit messages:
-__[adapted from Chris Beams' article](https://chris.beams.io/posts/git-commit)__
+[Other Tips to improve your commit messages: adapted from Chris Beams' article](https://chris.beams.io/posts/git-commit)
   > * Write your message in imperative mood in the summary line
   > * Wrap the body text at 72 characters
   > * Capitalize the subject line 
