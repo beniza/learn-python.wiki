@@ -1,0 +1,6 @@
+# Version Control Best Practices
+In this article we will look at some of the *Best Practices* we can follow as we collaborate using git. If you haven't already read how to [[collaboration workflow|collaborate on git]], I encourage you to do so before you continue.
+
+## Commit Related Changes
+A commit is a message to yourself and other collaborators that you have finished working on something and you believe that it is ready. You might be tempted to commit incomplete work (eg: signing off at the end of day and you haven't completed the current task), but abstain from doing so. I recommend you breaking the problem into small, but logical, chunks and then work on it. It will also help as small commits make it easier for other developers to understand the changes and roll them back if something went wrong. With tools like the staging area and ability to stage only parts of a file, Git makes it easy to  create very granular commits.
+> Tip: You can create a separate branch for each issues, so that commits can be more meaningful.
