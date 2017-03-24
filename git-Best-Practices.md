@@ -1,3 +1,5 @@
+> This work is a plain adaptation of the content from the developers of Tower - a GUI based version controlling system built on Git. You can find it [here](https://www.git-tower.com/learn/cheat-sheets/git). If you want to avoid the hassle of learning the command line commands, you may want to consider using a GUI based system. I will not recommend anyone to completely ignore the command line commands, but if you are that person who is intimidated by that scary black window you can safely switch to a GUI based engine.  
+
 # Version Control Best Practices
 In this article we will look at some of the *Best Practices* we can follow as we collaborate using git. If you haven't already read how to [[collaborate on git|collaboration workflow]], I encourage you to do so before you continue.
 
@@ -22,3 +24,5 @@ In a collaboration task, communication between the collaborates keep them walk t
 Obviously, you'd say. Still we are tempted to "think" that _my code works_ out of the box. While it is difficult for a coder to test the code thoroughly you must make sure that your it is completed and has no side effects. Keep the big picture in mind as you test your code. 
 > Note: Always take step back before committing and think what impact your code make on the program as a whole and what other collaborators are doing.
 
+## Use Branches
+One of the most powerful feature of git is it's ability to maintain and manage codes in multiple branches. You should take maximum advantage of Branching in your development workflows. Be it for a future release or adding a new feature or to fix a bug or even to try a new idea. Remember, branches are the perfect tool to help you avoid mixing up different lines of development. 
