@@ -21,7 +21,7 @@ In a collaboration task, communication between the collaborates keep them walk t
   > * Capitalize the subject line 
 
 ## Test your code before committing
-Obviously, you'd say. Still we are tempted to "think" that _my code works_ out of the box. While it is difficult for a coder to test the code thoroughly you must make sure that your it is completed and has no side effects. Keep the big picture in mind as you test your code. 
+Obviously, you'd say. Still we are tempted to "think" that [_**my code works**_](https://www.gadgetdaily.xyz/10-reasons-why-you-should-test-your-code/) out of the box. While it is difficult for a coder to test the code thoroughly you must make sure that your it is completed and has no side effects. Keep the big picture in mind as you test your code. 
 > Note: Always take step back before committing and think what impact your code make on the program as a whole and what other collaborators are doing.
 
 ## Use Branches
