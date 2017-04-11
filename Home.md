@@ -1,3 +1,5 @@
 Welcome to the learningPython wiki!
 
-Read the [[Collaboration Workflow]] here
+Read the [[Git Collaboration Workflow]] here
+
+Read the [[Agile Software Project Management Details]] here
